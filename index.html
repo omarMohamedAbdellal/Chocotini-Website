@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Tailwind Test</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<header class="flex items-center justify-between text-xl p-4 transition-all opacity-95 bg-yellow-900/80 h-24 fixed w-full">
+    <img src="logo.png" class="w-55 md:w-55 w-32" alt="Logo Chocotitti">
+    <ul class="flex gap-6 font-medium gap-2 md:gap-6">
+        <li class="hover:text-clifford cursor-pointer transition text-white font-bold text-sm md:text-xl"><a href="#Home">Home</a></li>
+        <li class="hover:text-clifford cursor-pointer transition text-white font-bold text-sm md:text-xl"><a href="#About">About</a></li>
+        <li class="hover:text-clifford cursor-pointer transition text-white font-bold text-sm md:text-xl"><a href="#Team">Team</a></li>
+        <li class="hover:text-clifford cursor-pointer transition text-white font-bold text-sm md:text-xl"><a href="#Impact">Impact</a></li>
+        <li class="hover:text-clifford cursor-pointer transition text-white font-bold text-sm md:text-xl"><a href="#Order">Order</a></li>
+    </ul>
+</header>
+<main>
+<section id="Home" class="bg-[url('background.png')] bg-cover bg-center pr-65 text-2xl">
+  <ul class="flex flex-col
+             ms-0 md:ms-210
+             h-dvh
+             w-full md:w-150
+             pt-40 md:pt-70
+             font-bold text-3xl text-[#884d24]
+             items-center md:items-start">
+    <div class="text-center">
+      <li>A new taste... a new sensation...</li>
+      <li>A small step towards experiencing it...</li>
+      <li>Great pleasure in every spoonful...</li>
+      <li class="underline">Ready for a surprise?!</li>
+    </div>
+  </ul>
+</section>
+<section id="About" class="text-[#884d24]">
+  <h1 class="before:content-[''] after:content-[''] text-6xl flex justify-center m-10 font-bold">About</h1>
+  <div class="grid grid-cols-1 md:grid-cols-2">
+    <div class="pt-10 md:pt-40">
+      <ul class="flex flex-col items-center justify-center text-3xl font-semibold">
+        <li class="underline">Who are we?</li>
+        <li>We are working on producing a healthy date seed spread,</li>
+        <li>completely free of hydrogenated ingredients, with 50% less</li>
+        <li>sugar than any other spread on the market. We have crafted</li>
+        <li>a healthy alternative packed with nutrients and balanced</li>
+        <li>nutrition without compromising on taste.</li>
+      </ul>
+      <h2 class="underline flex mt-20 justify-center text-4xl font-bold">How does the manufacturing process work?</h2>
+      <ul class="flex flex-col items-center justify-center text-3xl font-bold">
+        <li>1 Date seed collecting from date factories.</li>
+        <li>2 Date seed grinding & roasting.</li>
+        <li>3 Spread manufacturing.</li>
+        <li>4 Spread packaging & distributing.</li>
+      </ul>
+    </div>
+    <div class="grid grid-cols-2 gap-4 m-5">
+      <img src="chicotini.jpeg" class="object-cover rounded-xl shadow-md">
+      <img src="tini.jpeg" class="object-cover bg-center rounded-xl shadow-md">
+      <img src="small-chocotini.jpeg" class="col-span-2 object-cover rounded-xl shadow-md">
+    </div>
+  </div>
+</section>
+<section id="Team">
+  <h2 class="flex justify-center items-center p-10 text-5xl text-center font-bold text-[#884d24]">
+    Our Team
+  </h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 justify-items-center place-items-center text-white gap-5 px-5">
+    <div class="bg-[#884d24] rounded-2xl p-7 text-center">
+      <h3 class="text-3xl font-bold">Taghreed A.Elfiky</h3>
+      <h4 class="text-2xl font-bold">Founder & CEO</h4>
+      <ul class="text-xl font-bold">
+        <li>2 years experience in startup Teaching Assistant at faculty of</li>
+        <li>Nutrition & Food Technology of MSA University.</li>
+      </ul>
+    </div>
+    <div>
+      <img src="team.jpeg" alt="My Team" class="w-96 h-96 rounded-2xl">
+    </div>
+    <div class="rounded-2xl p-10 bg-[#884d24] text-white">
+      <h3 class="text-3xl font-bold">Ali Hussein Ali</h3>
+      <h4 class="text-2xl font-bold">Co-Founder & COO</h4>
+      <ul class="text-xl font-bold">
+        <li>Student at the faculty of 3 years experience in startup engineering,</li>
+        <li>department of management & machines industry & fast-food</li>
+        <li>restaurants Student at mining and metallurgy, Suez university the</li>
+        <li>faculty of engineering, department of mining and metallurgy, Suez</li>
+        <li>university.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="Impact" class="text-white">
+  <h2 class="text-4xl flex justify-center text-center items-center p-10 text-[#884d24] font-bold">competitions</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 px-5 md:px-0">
+    <div class="bg-[#884d24] p-5 hover:scale-110 duration-1000 rounded-4xl">
+      <img src="stars.png" alt="" class="border-yellow-300 border-2 rounded-2xl">
+      <p class="text-3xl flex text-center p-5">🥇 First place in the STARS competition in cooperation with Hayat Karima and the Library of Alexandria</p>
+    </div>
+    <div class="bg-[#884d24] gap-10 p-5 hover:scale-110 duration-1000 rounded-4xl">
+      <img src="المؤتمر الدولي للمناخ.png" alt="" class="border-yellow-300 border-2 rounded-2xl">
+      <p class="text-3xl flex text-center p-5">🏆 The project was selected as one of the top 10 projects to be honored at the International Climate Conference, in the presence of a number of ministers and Egyptian ambassadors.</p>
+    </div>
+    <div class="bg-[#884d24] gap-10 p-5 hover:scale-110 duration-1000 rounded-4xl">
+      <img src="icealex.jpg" alt="" class="border-yellow-300 border-2 rounded-2xl">
+      <p class="text-3xl flex text-center p-5">🥈 Second place in the ICEALEX Startups of Africa competition</p>
+    </div>
+    <div class="bg-[#884d24] gap-10 p-5 hover:scale-110 duration-1000 rounded-4xl">
+      <img src="ispark.jpg" alt="" class="border-yellow-300 border-2 rounded-2xl">
+      <p class="text-3xl flex text-center p-5">🥇 First place in the iSpark competition – Alexandria</p>
+    </div>
+    <div class="bg-[#884d24] gap-10 p-5 hover:scale-110 duration-1000 rounded-4xl">
+      <img src="choco.png" alt="" class="border-yellow-300 border-2 rounded-2xl">
+      <p class="text-3xl flex text-center p-5">Our product in the International Climate Conference competition</p>
+    </div>
+    <div class="bg-[#884d24] gap-10 p-5 hover:scale-110 duration-1000 rounded-4xl">
+      <img src="طموح.png" alt="" class="border-yellow-300 border-2 rounded-2xl">
+      <p class="text-3xl flex text-center p-5">🏆 Qualifying among the top 5 teams in the Ambition competition organized by Etijah Organization, out of more than 10,000 participants.</p>
+    </div>
+  </div>
+</section>
+<section>
+  <h2 class="text-4xl flex justify-center p-15 text-[#884d24] font-bold">
+    Our Impact & SDG'S
+  </h2>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-10 px-5 md:px-0">
+    <div class="bg-[#884d24] rounded-2xl flex text-center flex-col pt-10 font-bold">
+      <h3 class="text-3xl underline">Social Impact:</h3>
+      <p class="text-2xl">•Over 29 million child in Egypt are affected by hydrogenated oils and Over 14 Million Egyptian Child Suffer from malnutrition.</p>
+    </div>
+    <div class="bg-[#884d24] rounded-2xl flex text-center flex-col pt-10 font-bold">
+      <img src="value.png" alt="">
+    </div>
+    <div class="bg-[#884d24] rounded-2xl flex text-center flex-col pt-10 font-bold">
+      <h3 class="text-3xl underline">Carbon Footprint Reduction:</h3>
+      <p class="text-2xl">•Prevented 600,000 tons of CO₂ emissions by recycling date seeds instead of burning them.</p>
+    </div>
+    <div class="col-span-1 md:col-span-3 flex flex-col items-center justify-center bg-[#884d24] rounded-2xl p-10 text-center pt-10 font-bold">
+      <h3 class="text-3xl underline">Environmental Impact:</h3>
+      <p>•300,000 tons of date seeds recycled annually and Saved 1,500,000 cubic meters of water by replacing cocoa with date seed powder.</p>
+    </div>
+  </div>
+</section>
+<section>
+  <h2 class="text-5xl flex justify-center p-20 m-10 text-[#884d24] font-bold">Reviews</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4">
+    <div><img src="review-1.png" alt=""></div>
+    <div><img src="review-2.jpeg" alt=""></div>
+    <div><img src="review-3.jpeg" alt=""></div>
+    <div><img src="review-4.jpeg" alt=""></div>
+  </div>
+</section>
+<section id="Order" class="grid grid-cols-1 md:grid-cols-2 gap-20 justify-items-center py-10">
+  <div>
+    <img src="happy.jpeg" alt="" class="w-xl max-h-2xl">
+  </div>
+  <div>
+    <h3 class="underline text-center text-3xl text-[#884d24] font-bold flex justify-center">Order Now</h3>
+    <img src="qr.png" alt="">
+    <p class="underline hover:text-amber-600 text-4xl p-3 text-center pr-7 text-[#884d24] font-bold">
+      <i class="fa-brands fa-whatsapp"></i>
+      +201115894362
+    </p>
+    <div class="grid grid-cols-3">
+      <a href="https://www.facebook.com/">
+        <i class="fa-brands fa-facebook text-6xl"></i>
+      </a>
+      <a href="https://www.instagram.com/">
+        <i class="fa-brands fa-instagram text-6xl"></i>
+      </a>
+      <a href="https://www.youtube.com/">
+        <i class="fa-brands fa-youtube text-6xl"></i>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="bg-[#884d24] h-24 mt-20">
+  <h2 class="flex items-center text-center h-24 justify-center text-3xl text-white">
+    Copyright © frontend in IEEE by Eng.Esraa Qurany
+  </h2>
+</footer>
+</body>
+</html>
